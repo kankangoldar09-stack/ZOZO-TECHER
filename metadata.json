@@ -1,0 +1,6 @@
+{
+  "name": "ZoZo Sir - Voice Teacher",
+  "description": "Voice-to-voice Hindi teacher ZoZo Sir created by Jeet teaching Mathematics, English, and Hindi Vyakaran with concept clarity and voice interaction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
